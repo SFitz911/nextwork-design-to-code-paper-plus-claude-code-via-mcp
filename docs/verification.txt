@@ -1,0 +1,5 @@
+$ /workspace/nextwork-portfolio/.venv/bin/python test_canvas_mcp.py | grep -q 'CANVAS MCP OK' && (cd app && npm ci --silent > /dev/null 2>&1 && npm run build 2>&1 | tail -2 | grep -q built) && echo DESIGN OK
+
+DESIGN OK
+
+[exit code 0]

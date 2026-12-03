@@ -1,0 +1,406 @@
+{
+ "title": "AI Trends Dashboard",
+ "elements": [
+  {
+   "id": "dash-root",
+   "tag": "div",
+   "style": "position:absolute;left:0;top:0;width:1440px;height:900px;display:flex;font-family:Inter,system-ui,-apple-system,'Segoe UI',sans-serif;background:#f5f5f4;color:#1c1917;overflow:hidden;box-sizing:border-box;"
+  },
+  {
+   "id": "dash-sidebar",
+   "tag": "div",
+   "parent": "dash-root",
+   "style": "width:232px;flex-shrink:0;background:#ffffff;border-right:1px solid #e7e5e4;padding:24px 16px;box-sizing:border-box;display:flex;flex-direction:column;gap:4px;"
+  },
+  {
+   "id": "dash-main",
+   "tag": "div",
+   "parent": "dash-root",
+   "style": "flex:1;display:flex;flex-direction:column;min-width:0;"
+  },
+  {
+   "id": "dash-logo",
+   "tag": "div",
+   "parent": "dash-sidebar",
+   "style": "font-size:16px;font-weight:700;letter-spacing:-0.01em;padding:8px 12px 24px;",
+   "text": "Logo"
+  },
+  {
+   "id": "nav-1",
+   "tag": "div",
+   "parent": "dash-sidebar",
+   "style": "font-size:14px;font-weight:500;color:#3730a3;background:#eef2ff;padding:10px 12px;border-radius:8px;",
+   "text": "Overview"
+  },
+  {
+   "id": "nav-2",
+   "tag": "div",
+   "parent": "dash-sidebar",
+   "style": "font-size:14px;font-weight:500;color:#57534e;padding:10px 12px;border-radius:8px;",
+   "text": "Trends"
+  },
+  {
+   "id": "nav-3",
+   "tag": "div",
+   "parent": "dash-sidebar",
+   "style": "font-size:14px;font-weight:500;color:#57534e;padding:10px 12px;border-radius:8px;",
+   "text": "Models"
+  },
+  {
+   "id": "nav-4",
+   "tag": "div",
+   "parent": "dash-sidebar",
+   "style": "font-size:14px;font-weight:500;color:#57534e;padding:10px 12px;border-radius:8px;",
+   "text": "Reports"
+  },
+  {
+   "id": "dash-topbar",
+   "tag": "div",
+   "parent": "dash-main",
+   "style": "height:72px;flex-shrink:0;display:flex;align-items:center;justify-content:space-between;padding:0 32px;background:#ffffff;border-bottom:1px solid #e7e5e4;box-sizing:border-box;"
+  },
+  {
+   "id": "dash-content",
+   "tag": "div",
+   "parent": "dash-main",
+   "style": "flex:1;padding:32px;display:flex;flex-direction:column;gap:24px;box-sizing:border-box;overflow:hidden;"
+  },
+  {
+   "id": "dash-title",
+   "tag": "div",
+   "parent": "dash-topbar",
+   "style": "font-size:20px;font-weight:600;letter-spacing:-0.01em;line-height:28px;",
+   "text": "AI Trends Dashboard"
+  },
+  {
+   "id": "dash-date",
+   "tag": "div",
+   "parent": "dash-topbar",
+   "style": "font-size:14px;color:#78716c;",
+   "text": "Thu, Dec 3, 2026"
+  },
+  {
+   "id": "dash-stats",
+   "tag": "div",
+   "parent": "dash-content",
+   "style": "display:grid;grid-template-columns:repeat(4,1fr);gap:24px;"
+  },
+  {
+   "id": "dash-chart",
+   "tag": "div",
+   "parent": "dash-content",
+   "style": "height:300px;flex-shrink:0;background:#ffffff;border:1px solid #e7e5e4;border-radius:12px;padding:24px;box-sizing:border-box;display:flex;flex-direction:column;gap:16px;"
+  },
+  {
+   "id": "dash-table",
+   "tag": "div",
+   "parent": "dash-content",
+   "style": "background:#ffffff;border:1px solid #e7e5e4;border-radius:12px;padding:24px;box-sizing:border-box;display:flex;flex-direction:column;gap:8px;"
+  },
+  {
+   "id": "stat-1",
+   "tag": "div",
+   "parent": "dash-stats",
+   "style": "background:#ffffff;border:1px solid #e7e5e4;border-radius:12px;padding:20px 24px;display:flex;flex-direction:column;gap:8px;box-sizing:border-box;"
+  },
+  {
+   "id": "stat-2",
+   "tag": "div",
+   "parent": "dash-stats",
+   "style": "background:#ffffff;border:1px solid #e7e5e4;border-radius:12px;padding:20px 24px;display:flex;flex-direction:column;gap:8px;box-sizing:border-box;"
+  },
+  {
+   "id": "stat-3",
+   "tag": "div",
+   "parent": "dash-stats",
+   "style": "background:#ffffff;border:1px solid #e7e5e4;border-radius:12px;padding:20px 24px;display:flex;flex-direction:column;gap:8px;box-sizing:border-box;"
+  },
+  {
+   "id": "stat-4",
+   "tag": "div",
+   "parent": "dash-stats",
+   "style": "background:#ffffff;border:1px solid #e7e5e4;border-radius:12px;padding:20px 24px;display:flex;flex-direction:column;gap:8px;box-sizing:border-box;"
+  },
+  {
+   "id": "chart-header",
+   "tag": "div",
+   "parent": "dash-chart",
+   "style": "display:flex;justify-content:space-between;align-items:center;"
+  },
+  {
+   "id": "table-header",
+   "tag": "div",
+   "parent": "dash-table",
+   "style": "font-size:16px;font-weight:600;line-height:24px;padding-bottom:8px;",
+   "text": "Table"
+  },
+  {
+   "id": "chart-bars",
+   "tag": "div",
+   "parent": "dash-chart",
+   "style": "flex:1;display:flex;align-items:flex-end;gap:12px;border-bottom:1px solid #e7e5e4;padding-bottom:0;min-height:0;"
+  },
+  {
+   "id": "stat-1-label",
+   "tag": "div",
+   "parent": "stat-1",
+   "style": "font-size:12px;font-weight:500;line-height:16px;color:#78716c;text-transform:uppercase;letter-spacing:0.06em;",
+   "text": "Metric"
+  },
+  {
+   "id": "stat-1-value",
+   "tag": "div",
+   "parent": "stat-1",
+   "style": "font-size:28px;font-weight:600;line-height:36px;letter-spacing:-0.02em;",
+   "text": "00"
+  },
+  {
+   "id": "stat-2-label",
+   "tag": "div",
+   "parent": "stat-2",
+   "style": "font-size:12px;font-weight:500;line-height:16px;color:#78716c;text-transform:uppercase;letter-spacing:0.06em;",
+   "text": "Metric"
+  },
+  {
+   "id": "stat-2-value",
+   "tag": "div",
+   "parent": "stat-2",
+   "style": "font-size:28px;font-weight:600;line-height:36px;letter-spacing:-0.02em;",
+   "text": "00"
+  },
+  {
+   "id": "stat-3-label",
+   "tag": "div",
+   "parent": "stat-3",
+   "style": "font-size:12px;font-weight:500;line-height:16px;color:#78716c;text-transform:uppercase;letter-spacing:0.06em;",
+   "text": "Metric"
+  },
+  {
+   "id": "stat-3-value",
+   "tag": "div",
+   "parent": "stat-3",
+   "style": "font-size:28px;font-weight:600;line-height:36px;letter-spacing:-0.02em;",
+   "text": "00"
+  },
+  {
+   "id": "stat-4-label",
+   "tag": "div",
+   "parent": "stat-4",
+   "style": "font-size:12px;font-weight:500;line-height:16px;color:#78716c;text-transform:uppercase;letter-spacing:0.06em;",
+   "text": "Metric"
+  },
+  {
+   "id": "stat-4-value",
+   "tag": "div",
+   "parent": "stat-4",
+   "style": "font-size:28px;font-weight:600;line-height:36px;letter-spacing:-0.02em;",
+   "text": "00"
+  },
+  {
+   "id": "chart-title",
+   "tag": "div",
+   "parent": "chart-header",
+   "style": "font-size:16px;font-weight:600;line-height:24px;",
+   "text": "Chart"
+  },
+  {
+   "id": "chart-legend",
+   "tag": "div",
+   "parent": "chart-header",
+   "style": "font-size:12px;line-height:16px;color:#78716c;",
+   "text": "Metric"
+  },
+  {
+   "id": "table-row-head",
+   "tag": "div",
+   "parent": "dash-table",
+   "style": "display:grid;grid-template-columns:2fr 1fr 1fr 1fr;padding:10px 0;border-bottom:1px solid #e7e5e4;font-size:12px;font-weight:500;line-height:16px;color:#78716c;text-transform:uppercase;letter-spacing:0.06em;"
+  },
+  {
+   "id": "table-row-1",
+   "tag": "div",
+   "parent": "dash-table",
+   "style": "display:grid;grid-template-columns:2fr 1fr 1fr 1fr;padding:12px 0;border-bottom:1px solid #f5f5f4;font-size:14px;line-height:20px;color:#1c1917;"
+  },
+  {
+   "id": "table-row-2",
+   "tag": "div",
+   "parent": "dash-table",
+   "style": "display:grid;grid-template-columns:2fr 1fr 1fr 1fr;padding:12px 0;border-bottom:1px solid #f5f5f4;font-size:14px;line-height:20px;color:#1c1917;"
+  },
+  {
+   "id": "table-row-3",
+   "tag": "div",
+   "parent": "dash-table",
+   "style": "display:grid;grid-template-columns:2fr 1fr 1fr 1fr;padding:12px 0;font-size:14px;line-height:20px;color:#1c1917;"
+  },
+  {
+   "id": "bar-1",
+   "tag": "div",
+   "parent": "chart-bars",
+   "style": "flex:1;height:64px;background:#c7d2fe;border-radius:4px 4px 0 0;"
+  },
+  {
+   "id": "bar-2",
+   "tag": "div",
+   "parent": "chart-bars",
+   "style": "flex:1;height:80px;background:#c7d2fe;border-radius:4px 4px 0 0;"
+  },
+  {
+   "id": "bar-3",
+   "tag": "div",
+   "parent": "chart-bars",
+   "style": "flex:1;height:72px;background:#c7d2fe;border-radius:4px 4px 0 0;"
+  },
+  {
+   "id": "bar-4",
+   "tag": "div",
+   "parent": "chart-bars",
+   "style": "flex:1;height:98px;background:#a5b4fc;border-radius:4px 4px 0 0;"
+  },
+  {
+   "id": "bar-5",
+   "tag": "div",
+   "parent": "chart-bars",
+   "style": "flex:1;height:110px;background:#a5b4fc;border-radius:4px 4px 0 0;"
+  },
+  {
+   "id": "bar-6",
+   "tag": "div",
+   "parent": "chart-bars",
+   "style": "flex:1;height:104px;background:#a5b4fc;border-radius:4px 4px 0 0;"
+  },
+  {
+   "id": "bar-7",
+   "tag": "div",
+   "parent": "chart-bars",
+   "style": "flex:1;height:124px;background:#818cf8;border-radius:4px 4px 0 0;"
+  },
+  {
+   "id": "bar-8",
+   "tag": "div",
+   "parent": "chart-bars",
+   "style": "flex:1;height:118px;background:#818cf8;border-radius:4px 4px 0 0;"
+  },
+  {
+   "id": "bar-9",
+   "tag": "div",
+   "parent": "chart-bars",
+   "style": "flex:1;height:138px;background:#818cf8;border-radius:4px 4px 0 0;"
+  },
+  {
+   "id": "bar-10",
+   "tag": "div",
+   "parent": "chart-bars",
+   "style": "flex:1;height:132px;background:#6366f1;border-radius:4px 4px 0 0;"
+  },
+  {
+   "id": "bar-11",
+   "tag": "div",
+   "parent": "chart-bars",
+   "style": "flex:1;height:152px;background:#6366f1;border-radius:4px 4px 0 0;"
+  },
+  {
+   "id": "bar-12",
+   "tag": "div",
+   "parent": "chart-bars",
+   "style": "flex:1;height:168px;background:#4f46e5;border-radius:4px 4px 0 0;"
+  },
+  {
+   "id": "cell-1-1",
+   "tag": "div",
+   "parent": "table-row-head",
+   "text": "Name"
+  },
+  {
+   "id": "cell-1-2",
+   "tag": "div",
+   "parent": "table-row-head",
+   "text": "Metric"
+  },
+  {
+   "id": "cell-1-3",
+   "tag": "div",
+   "parent": "table-row-head",
+   "text": "Value"
+  },
+  {
+   "id": "cell-1-4",
+   "tag": "div",
+   "parent": "table-row-head",
+   "text": "Change"
+  },
+  {
+   "id": "cell-2-1",
+   "tag": "div",
+   "parent": "table-row-1",
+   "text": "Item"
+  },
+  {
+   "id": "cell-2-2",
+   "tag": "div",
+   "parent": "table-row-1",
+   "text": "Metric"
+  },
+  {
+   "id": "cell-2-3",
+   "tag": "div",
+   "parent": "table-row-1",
+   "text": "00"
+  },
+  {
+   "id": "cell-2-4",
+   "tag": "div",
+   "parent": "table-row-1",
+   "text": "+0%"
+  },
+  {
+   "id": "cell-3-1",
+   "tag": "div",
+   "parent": "table-row-2",
+   "text": "Item"
+  },
+  {
+   "id": "cell-3-2",
+   "tag": "div",
+   "parent": "table-row-2",
+   "text": "Metric"
+  },
+  {
+   "id": "cell-3-3",
+   "tag": "div",
+   "parent": "table-row-2",
+   "text": "00"
+  },
+  {
+   "id": "cell-3-4",
+   "tag": "div",
+   "parent": "table-row-2",
+   "text": "+0%"
+  },
+  {
+   "id": "cell-4-1",
+   "tag": "div",
+   "parent": "table-row-3",
+   "text": "Item"
+  },
+  {
+   "id": "cell-4-2",
+   "tag": "div",
+   "parent": "table-row-3",
+   "text": "Metric"
+  },
+  {
+   "id": "cell-4-3",
+   "tag": "div",
+   "parent": "table-row-3",
+   "text": "00"
+  },
+  {
+   "id": "cell-4-4",
+   "tag": "div",
+   "parent": "table-row-3",
+   "text": "+0%"
+  }
+ ]
+}
